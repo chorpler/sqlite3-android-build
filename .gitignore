@@ -2,3 +2,11 @@
 /libs/
 /obj/
 /sqlite-amalgamation-*.zip
+
+# IDEs
+.vscode
+.idea
+.history
+
+# macOS
+.DS_Store
